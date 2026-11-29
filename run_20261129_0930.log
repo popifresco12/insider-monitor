@@ -1,0 +1,44 @@
+
+============================================================
+1/4  Insiders SEC (Form 4)
+============================================================
+  [ 40.0] venta_masiva     CP Circle ML Holdco GP, LLC (Accionista >10% de Medline Inc.) VENDE 384,576,796$ en Medline Inc. (MDLN)
+  [ 40.0] venta_masiva     TC Group Cayman Investment Holdings, L.P. (Accionista >10% de Medline Inc.) VENDE 384,576,796$ en Medline Inc. (MDLN)
+  [ 33.4] venta_masiva     Hellman & Friedman Capital Partners X (Parallel), L.P. (Accionista >10% de Medline Inc.) VENDE 319,305,751$ en Medline I
+  [ 32.5] compra_grande    THIEL PETER (Consejero de Palantir Technologies Inc.) compra 30,502,751$ en Palantir Technologies Inc. (PLTR)
+  [ 24.6] venta_masiva     BCP 8 Holdings Mozart Manager L.L.C. (Accionista >10% de Medline Inc.) VENDE 230,542,569$ en Medline Inc. (MDLN)
+  [ 24.6] venta_masiva     BX Mozart ML-2 Holdco L.P. (Accionista >10% de Medline Inc.) VENDE 230,542,569$ en Medline Inc. (MDLN)
+  [ 21.0] cluster_compra   7 insiders distintos COMPRANDO en CTSO: BATOR MICHAEL G., Capponi Vincent, Chan Phillip P., Jones Edward Raymond, Kim Ji
+  [ 17.5] venta_masiva     Lucas Bruce (Consejero Delegado (CEO) de Slide Insurance Holdings, Inc.) VENDE 160,223,000$ en Slide Insurance Holdings,
+
+============================================================
+2/4  Congreso (indice oficial + PTRs)
+============================================================
+  operaciones de congresistas parseadas: 377
+
+============================================================
+2b/4  Cortos (posiciones bajistas) cruzados con compras
+============================================================
+  tickers con compras relevantes: 91
+  con dato de cortos: 52 de 91
+  avisos de squeeze: 8
+
+============================================================
+3/4  Portfolios por insider (18 meses de Form 4 + precios)
+============================================================
+  [57/60] Panagiotidis Petros Panagiotis |  4 form | ops  12 | valor    35,918,999 | resultado    -9,811,870 (-21.5%)
+  [58/60] Fisher David                   | 27 form | ops  57 | valor             0 | resultado    53,156,460 (517.3%)
+  [59/60] Duda Kenneth                   | 30 form | ops 350 | valor    25,763,240 | resultado    60,619,876 (21.7%)
+  [60/60] Francis Richard D              |  9 form | ops  16 | valor    16,205,495 | resultado     7,016,855 (11.5%)
+
+portfolios.json: 60 personas | con curva de evolucion: 57
+
+============================================================
+4/4  Dashboard
+============================================================
+index.html generado: 442,954 bytes
+compras: 462 | ventas: 1060 | avisos: 48 | insiders: 1189 | con portfolio: 60
+clusters: 10 | contracorriente: 85 | politicos: 36 | ops congreso: 377
+
+
+Pipeline completado 2026-11-29T10:11:52
