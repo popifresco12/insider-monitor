@@ -1,0 +1,45 @@
+
+============================================================
+1/4  Insiders SEC (Form 4)
+============================================================
+  [ 18.0] cluster_compra   6 insiders distintos COMPRANDO en EONR: Bulpitt Kyle, Caravaggio Dante, Salvucci Joseph V Jr, Salvucci Joseph V Sr, Trot
+  [ 12.0] compra_grande    SEI Core Property Fund, L.P. (Accionista >10% de Core University Living Real Estate Income Trust) compra 10,001,957$ en 
+  [ 12.0] cluster_compra   4 insiders distintos COMPRANDO en ATLO: Cassabaum Michelle R, Johnson Dan E, Swartz Kevin L, Trost Scot A.
+  [ 12.0] cluster_compra   4 insiders distintos COMPRANDO en BHR: Coe Justin, Haiman Robert G., Hirsch Daniel J., Stockton Richard J
+  [ 12.0] cluster_compra   4 insiders distintos COMPRANDO en CWBC: BARTLEIN ROBERT, CAGLE DAWN M, GILL JAGROOP, LIVINGSTON SHANNON R
+  [ 12.0] compra_grande    Manulife (International) Ltd (Accionista >10% de John Hancock GA Mortgage Trust) compra 9,999,951$ en John Hancock GA Mo
+  [ 11.9] compra_grande    Clearlake Capital RIC Management, LLC (Accionista >10% de Clearlake Private Markets Fund) compra 9,900,000$ en Clearlake
+  [ 11.6] compra_grande    HAMILTON LANE ADVISORS LLC (Accionista >10% de Hamilton Lane Credit Income Fund) compra 9,600,000$ en Hamilton Lane Cred
+
+============================================================
+2/4  Congreso (indice oficial + PTRs)
+============================================================
+  operaciones de congresistas parseadas: 364
+
+============================================================
+2b/4  Cortos (posiciones bajistas) cruzados con compras
+============================================================
+  tickers con compras relevantes: 72
+  con dato de cortos: 0 de 72
+  avisos de squeeze: 0
+
+============================================================
+3/4  Portfolios por insider (18 meses de Form 4 + precios)
+============================================================
+  [57/60] Cassabaum Michelle R           | 11 form | ops  11 | valor        57,520 | resultado        10,124 (21.4%)
+  [58/60] Bulpitt Kyle                   |  1 form | ops   1 | valor         6,373 | resultado         1,372 (27.4%)
+  [59/60] CAGLE DAWN M                   |  9 form | ops   8 | valor        18,696 | resultado         4,609 (18.6%)
+  [60/60] Williams Mark                  |  5 form | ops   6 | valor        36,998 | resultado        -9,942 (-21.2%)
+
+portfolios.json: 60 personas | con curva de evolucion: 44
+
+============================================================
+4/4  Dashboard
+============================================================
+index.html generado: 344,676 bytes
+compras: 369 | ventas: 1503 | avisos: 40 | insiders: 2062 | con portfolio: 60
+clusters: 10 | contracorriente: 33 | politicos: 36 | ops congreso: 364
+
+
+Pipeline completado 2026-12-04T10:32:10
+EXIT=0
