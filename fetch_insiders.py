@@ -27,26 +27,42 @@ def dias_atras(n):
     return d.isoformat()
 
 # ── 1. listado de Form 4 de los ultimos N dias ──
-def listar_form4(dias=2):
-    out = []
-    for pagina in range(0, 25):                    # hasta 2500 filings (la ventana de 5 dias trae 1400-1700)
-        q = urllib.parse.urlencode({"q": "", "forms": "4", "dateRange": "custom",
-                                    "startdt": dias_atras(dias), "enddt": dias_atras(0), "from": pagina * 100})
-        d = json.loads(get(f"https://efts.sec.gov/LATEST/search-index?{q}"))
-        hits = d["hits"]["hits"]
-        if not hits:
-            break
-        for h in hits:
-            src = h["_source"]
-            out.append({
-                "acc": h["_id"].split(":")[0],
-                "doc": h["_id"].split(":")[1],
-                "cik": src["ciks"][0],
-                "nombres": src.get("display_names") or [],
-                "fecha": src.get("file_date"),
-                "sic": (src.get("sics") or [None])[0],
-            })
-        time.sleep(0.3)
+def listar_form4(dias=5):
+    """Indice dia por dia: la API corta en 2.500 filings por consulta, asi que un unico
+    rango de 5 dias se queda clavado en 2.500 y pierde los dias mas antiguos."""
+    out, vistos = [], set()
+    for k in range(dias, -1, -1):                  # de mas antiguo a mas reciente
+        fecha = dias_atras(k)
+        n_dia = 0
+        for pagina in range(0, 25):                # hasta 2.500 por dia (un dia real trae <1.500)
+            q = urllib.parse.urlencode({"q": "", "forms": "4", "dateRange": "custom",
+                                        "startdt": fecha, "enddt": fecha, "from": pagina * 100})
+            try:
+                d = json.loads(get(f"https://efts.sec.gov/LATEST/search-index?{q}"))
+            except Exception as e:
+                print("   ERR indice", fecha, "pagina", pagina, type(e).__name__)
+                time.sleep(2)
+                continue                           # un 500 de la SEC no debe tirar el listado
+            hits = d["hits"]["hits"]
+            if not hits:
+                break
+            for h in hits:
+                src = h["_source"]
+                acc = h["_id"].split(":")[0]
+                if acc in vistos:
+                    continue
+                vistos.add(acc)
+                n_dia += 1
+                out.append({
+                    "acc": acc,
+                    "doc": h["_id"].split(":")[1],
+                    "cik": src["ciks"][0],
+                    "nombres": src.get("display_names") or [],
+                    "fecha": src.get("file_date"),
+                    "sic": (src.get("sics") or [None])[0],
+                })
+            time.sleep(0.2)
+        print("   ", fecha, n_dia)
     return out
 
 # ── 2. parsear el XML de cada Form 4 ──
