@@ -1,0 +1,44 @@
+
+============================================================
+1/4  Insiders SEC (Form 4)
+============================================================
+  [ 24.0] compra_grande    Manufacturers Life Insurance Co (Bermuda Branch) (Accionista >10% de John Hancock GA Senior Loan Trust) compra 21,999,52
+  [ 22.2] compra_grande    NATUZZI PASQUALE (Consejero de NATUZZI S P A) compra 20,196,462$ en NATUZZI S P A (NTZ)
+  [ 20.1] compra_grande    HAMILTON LANE ADVISORS LLC (Accionista >10% de Hamilton Lane Credit Income Fund) compra 18,100,000$ en Hamilton Lane Cre
+  [ 18.0] cluster_compra   6 insiders distintos COMPRANDO en GPRE: Anderson James D, GRASSI CARL J., Havasi Imre, Osowski Chris, Reis Ann, Sweeney 
+  [ 13.9] venta_masiva     Refo SCSp (Accionista >10% de Reformation Inc.) VENDE 123,768,000$ en Reformation Inc. (REF)
+  [ 12.9] venta_masiva     BSIV Hold 101, LP (Accionista >10% de Neptune Insurance Holdings Inc.) VENDE 114,011,916$ en Neptune Insurance Holdings 
+  [ 12.0] compra_grande    SEI Core Property Fund, L.P. (Accionista >10% de Core University Living Real Estate Income Trust) compra 10,001,957$ en 
+  [ 12.0] cluster_compra   4 insiders distintos COMPRANDO en EONR: Bulpitt Kyle, Caravaggio Dante, Trotter Mitchell, Williams Mark
+
+============================================================
+2/4  Congreso (indice oficial + PTRs)
+============================================================
+  operaciones de congresistas parseadas: 376
+
+============================================================
+2b/4  Cortos (posiciones bajistas) cruzados con compras
+============================================================
+  tickers con compras relevantes: 62
+  con dato de cortos: 0 de 62
+  avisos de squeeze: 0
+
+============================================================
+3/4  Portfolios por insider (18 meses de Form 4 + precios)
+============================================================
+  [57/60] RICCARDI CHRIS                 |  3 form | ops  16 | valor        27,661 | resultado           239 (0.9%)
+  [58/60] BERNAU JAMES W                 |  6 form | ops  25 | valor        44,416 | resultado        -2,010 (-4.3%)
+  [59/60] Nissan Yitzhak                 |  7 form | ops  89 | valor     1,766,750 | resultado      -876,222 (-33.2%)
+  [60/60] Velicovich Brett               |  1 form | ops   1 | valor         8,100 | resultado           475 (6.2%)
+
+portfolios.json: 60 personas | con curva de evolucion: 44
+
+============================================================
+4/4  Dashboard
+============================================================
+index.html generado: 351,826 bytes
+compras: 352 | ventas: 1640 | avisos: 40 | insiders: 2140 | con portfolio: 60
+clusters: 10 | contracorriente: 22 | politicos: 36 | ops congreso: 376
+
+
+Pipeline completado 2026-12-07T10:11:42
