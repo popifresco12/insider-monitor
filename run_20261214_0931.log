@@ -1,0 +1,44 @@
+
+============================================================
+1/4  Insiders SEC (Form 4)
+============================================================
+  [ 28.3] compra_grande    Apollo Principal Holdings B, L.P. (Accionista >10% de Diameter Credit Co) compra 26,250,000$ en Diameter Credit Co (NONE
+  [ 21.7] compra_grande    APMH Invest A/S (Accionista >10% de Noble Corp plc) compra 19,695,000$ en Noble Corp plc (NE)
+  [ 21.5] venta_masiva     Blackstone Holdings III L.P. (Accionista >10% de Liftoff Mobile, Inc.) VENDE 199,716,235$ en Liftoff Mobile, Inc. (LFTO)
+  [ 21.5] venta_masiva     Redbird ML Holdco LP (Accionista >10% de Liftoff Mobile, Inc.) VENDE 199,716,235$ en Liftoff Mobile, Inc. (LFTO)
+  [ 20.9] venta_masiva     KKR Group Partnership L.P. (Accionista >10% de BrightView Holdings, Inc.) VENDE 194,444,101$ en BrightView Holdings, Inc
+  [ 20.9] venta_masiva     KKR BrightView Aggregator L.P. (Accionista >10% de BrightView Holdings, Inc.) VENDE 194,444,101$ en BrightView Holdings,
+  [ 20.8] venta_masiva     Arcline Double Eagle Master Fund-A LP (Consejero de Arxis, Inc.) VENDE 192,999,958$ en Arxis, Inc. (ARXS)
+  [ 18.5] compra_grande    Coliseum Capital Management, LLC (Consejero de UNIVERSAL TECHNICAL INSTITUTE INC) compra 16,487,178$ en UNIVERSAL TECHNI
+
+============================================================
+2/4  Congreso (indice oficial + PTRs)
+============================================================
+  operaciones de congresistas parseadas: 321
+
+============================================================
+2b/4  Cortos (posiciones bajistas) cruzados con compras
+============================================================
+  tickers con compras relevantes: 98
+  con dato de cortos: 0 de 98
+  avisos de squeeze: 0
+
+============================================================
+3/4  Portfolios por insider (18 meses de Form 4 + precios)
+============================================================
+  [57/60] Ku Yao-Ching                   |  7 form | ops   7 | valor       109,551 | resultado        84,878 (344.0%)
+  [58/60] He Jun                         | 10 form | ops  10 | valor     2,847,666 | resultado      -567,646 (-16.6%)
+  [59/60] Lin Shyue-Shyh                 | 13 form | ops  16 | valor     3,450,693 | resultado     2,782,490 (416.4%)
+  [60/60] Chen Pei-Hung                  |  9 form | ops   9 | valor       141,324 | resultado       110,597 (359.9%)
+
+portfolios.json: 60 personas | con curva de evolucion: 55
+
+============================================================
+4/4  Dashboard
+============================================================
+index.html generado: 401,065 bytes
+compras: 422 | ventas: 958 | avisos: 40 | insiders: 1410 | con portfolio: 60
+clusters: 10 | contracorriente: 31 | politicos: 36 | ops congreso: 321
+
+
+Pipeline completado 2026-12-14T10:09:52
