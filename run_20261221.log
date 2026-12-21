@@ -1,0 +1,44 @@
+
+============================================================
+1/4  Insiders SEC (Form 4)
+============================================================
+  [ 26.4] compra_grande    LIBERTY MUTUAL HOLDING Co INC. (Accionista >10% de 5C Lending Partners Corp.) compra 24,404,977$ en 5C Lending Partners 
+  [ 24.9] compra_grande    BERKSHIRE HATHAWAY INC (Accionista >10% de DELTA AIR LINES, INC.) compra 22,897,720$ en DELTA AIR LINES, INC. (DAL)
+  [ 24.5] compra_grande    BERKSHIRE HATHAWAY INC (Accionista >10% de DELTA AIR LINES, INC.) compra 22,490,354$ en DELTA AIR LINES, INC. (DAL)
+  [ 21.8] venta_masiva     SLTA IV (GP), L.L.C. (Consejero de Unity Software Inc.) VENDE 203,232,600$ en Unity Software Inc. (U)
+  [ 19.4] compra_grande    JS Capital Management LLC (Accionista >10% de Ranpak Holdings Corp.) compra 17,363,595$ en Ranpak Holdings Corp. (PACK)
+  [ 17.2] compra_grande    GOLDENTREE ASSET MANAGEMENT LP (Accionista >10% de Keenova Therapeutics plc) compra 15,160,250$ en Keenova Therapeutics 
+  [ 16.8] compra_grande    Owl Creek Asset Management, L.P. (Accionista >10% de PYXUS INTERNATIONAL, INC.) compra 14,750,508$ en PYXUS INTERNATIONA
+  [ 16.0] compra_grande    BERKSHIRE HATHAWAY INC (Accionista >10% de DELTA AIR LINES, INC.) compra 13,989,158$ en DELTA AIR LINES, INC. (DAL)
+
+============================================================
+2/4  Congreso (indice oficial + PTRs)
+============================================================
+  operaciones de congresistas parseadas: 288
+
+============================================================
+2b/4  Cortos (posiciones bajistas) cruzados con compras
+============================================================
+  tickers con compras relevantes: 106
+  con dato de cortos: 0 de 106
+  avisos de squeeze: 0
+
+============================================================
+3/4  Portfolios por insider (18 meses de Form 4 + precios)
+============================================================
+  [57/60] RESSLER RICHARD S              | 11 form | ops  22 | valor    44,967,822 | resultado  -430,992,191 (-87.2%)
+  [58/60] Kuba Shaul                     |  2 form | ops   5 | valor    44,967,822 | resultado  -430,992,191 (-87.2%)
+  [59/60] Shemesh Avraham                |  2 form | ops   5 | valor    44,967,822 | resultado  -430,992,191 (-87.2%)
+  [60/60] Armstrong Jason J.             |  2 form | ops   2 | valor        55,800 | resultado       -10,400 (-15.7%)
+
+portfolios.json: 60 personas | con curva de evolucion: 58
+
+============================================================
+4/4  Dashboard
+============================================================
+index.html generado: 419,724 bytes
+compras: 427 | ventas: 1472 | avisos: 40 | insiders: 2127 | con portfolio: 60
+clusters: 10 | contracorriente: 48 | politicos: 36 | ops congreso: 288
+
+
+Pipeline completado 2026-12-21T10:25:24
