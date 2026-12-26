@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T09:59:12",
+ "generado": "2026-12-26T09:53:10",
  "ventana_dias": 5,
  "filings_analizados": 1716,
  "registros": [
@@ -12246,9 +12246,9 @@
      "dudoso": false
     }
    ],
-   "precio_actual": 10.47,
+   "precio_actual": 10.48,
    "cambio90": -2.1,
-   "drawdown": -4.7
+   "drawdown": -4.6
   },
   {
    "insider": "Weaks Nathan E",
