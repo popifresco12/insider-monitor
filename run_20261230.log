@@ -1,0 +1,44 @@
+
+============================================================
+1/4  Insiders SEC (Form 4)
+============================================================
+  [  9.0] cluster_compra   3 insiders distintos COMPRANDO en KBSX: CHUANG DAVID, Chao Marie Wen-Chi, Tadla Sebastian Waldemar
+  [  8.6] compra_grande    Coliseum Capital Management, LLC (Consejero de UNIVERSAL TECHNICAL INSTITUTE INC) compra 6,573,741$ en UNIVERSAL TECHNIC
+  [  8.3] compra_grande    WATSA V PREM ET AL (Accionista >10% de Under Armour, Inc.) compra 6,300,000$ en Under Armour, Inc. (UA)
+  [  7.8] compra_grande    WATSA V PREM ET AL (Accionista >10% de Under Armour, Inc.) compra 5,776,528$ en Under Armour, Inc. (UA)
+  [  7.8] compra_grande    Ng Chen Lok (Consejero Delegado (CEO) de SAGTEC GLOBAL Ltd) compra 5,775,000$ en SAGTEC GLOBAL Ltd (SAGT)
+  [  6.9] compra_grande    Coliseum Capital Management, LLC (Consejero de UNIVERSAL TECHNICAL INSTITUTE INC) compra 4,932,484$ en UNIVERSAL TECHNIC
+  [  6.8] contracorriente  Tasso Partners, LLC (Accionista >10% de PAVmed Inc.) COMPRA 1,014,750$ en PAVmed Inc. (PAVM) con la accion -83% abajo en
+  [  6.0] contracorriente  Winklevoss Capital Fund, LLC (Consejero de Gemini Space Station, Inc.) COMPRA 1,479,328$ en Gemini Space Station, Inc. (
+
+============================================================
+2/4  Congreso (indice oficial + PTRs)
+============================================================
+  operaciones de congresistas parseadas: 2187
+
+============================================================
+2b/4  Cortos (posiciones bajistas) cruzados con compras
+============================================================
+  tickers con compras relevantes: 34
+  con dato de cortos: 0 de 34
+  avisos de squeeze: 0
+
+============================================================
+3/4  Portfolios por insider (18 meses de Form 4 + precios)
+============================================================
+  [57/60] Sarofim Christopher Binyon     |  2 form | ops   4 | valor     8,862,913 | resultado      -472,336 (-5.1%)
+  [58/60] Cohen Boaz                     |  1 form | ops   3 | valor             0 | resultado     4,880,949 (308.4%)
+  [59/60] Meeker David P                 |  7 form | ops  20 | valor    15,386,493 | resultado     7,655,171 (31.7%)
+  [60/60] Lie Sean                       | 10 form | ops 106 | valor    15,536,890 | resultado   -35,157,375 (-10.6%)
+
+portfolios.json: 60 personas | con curva de evolucion: 58
+
+============================================================
+4/4  Dashboard
+============================================================
+index.html generado: 426,876 bytes
+compras: 152 | ventas: 356 | avisos: 40 | insiders: 601 | con portfolio: 60
+clusters: 10 | contracorriente: 16 | politicos: 39 | ops congreso: 2187
+
+
+Pipeline completado 2026-12-30T09:48:46
