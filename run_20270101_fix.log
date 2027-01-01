@@ -1,0 +1,38 @@
+
+============================================================
+1/4  Insiders SEC (Form 4)
+============================================================
+  (omitido: --sin-sec, se reutiliza el data.json existente)
+
+============================================================
+2/4  Congreso (indice oficial + PTRs)
+============================================================
+  indice 2027 no disponible: HTTP Error 404: Not Found
+  operaciones de congresistas parseadas: 2179
+
+============================================================
+2b/4  Cortos (posiciones bajistas) cruzados con compras
+============================================================
+  tickers con compras relevantes: 57
+  con dato de cortos: 0 de 57
+  avisos de squeeze: 0
+
+============================================================
+3/4  Portfolios por insider (18 meses de Form 4 + precios)
+============================================================
+  [57/60] GABELLI MARIO J                        (cache)
+  [58/60] Faitelson Yakov                        (cache)
+  [59/60] ISQ Global Fund II GP LLC              (cache)
+  [60/60] Bass David                             (cache)
+
+portfolios.json: 60 personas | con curva de evolucion: 51
+
+============================================================
+4/4  Dashboard
+============================================================
+index.html generado: 379,388 bytes
+compras: 298 | ventas: 563 | avisos: 40 | insiders: 1028 | con portfolio: 60
+clusters: 10 | contracorriente: 23 | politicos: 38 | ops congreso: 2179
+
+
+Pipeline completado 2027-01-01T10:10:30

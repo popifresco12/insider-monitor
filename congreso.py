@@ -28,7 +28,14 @@ def indice(year=None):
     year = year or datetime.date.today().year
     zpath = os.path.join(CACHE, f"{year}FD.zip")
     if not (os.path.exists(zpath) and time.time() - os.path.getmtime(zpath) < 86400):
-        data = get(f"https://disclosures-clerk.house.gov/public_disc/financial-pdfs/{year}FD.zip", binary=True)
+        try:
+            data = get(f"https://disclosures-clerk.house.gov/public_disc/financial-pdfs/{year}FD.zip", binary=True)
+        except Exception as e:
+            print("  indice", year, "no disponible:", e)
+            if os.path.exists(zpath):
+                data = io.open(zpath, "rb").read()
+            else:
+                return []
         io.open(zpath, "wb").write(data)
     z = zipfile.ZipFile(zpath)
     name = f"{year}FD.txt"
@@ -43,7 +50,14 @@ def ptr_recientes(dias=30, year=None):
     year = year or datetime.date.today().year
     corte = datetime.date.today() - datetime.timedelta(days=dias)
     out = []
-    for r in indice(year):
+    filas, vistos = [], set()
+    for _y in (year, year - 1):
+        for _r in indice(_y):
+            if _r.get("DocID") in vistos:
+                continue
+            vistos.add(_r.get("DocID"))
+            filas.append(_r)
+    for r in filas:
         if (r.get("FilingType") or "").strip() != "P":
             continue
         try:

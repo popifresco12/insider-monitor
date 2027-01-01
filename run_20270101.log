@@ -1,0 +1,44 @@
+
+============================================================
+1/4  Insiders SEC (Form 4)
+============================================================
+  [ 11.3] venta_masiva     Machlis Bezhalel (Presidente y Consejero Delegado de ELBIT SYSTEMS LTD) VENDE 97,617,255$ en ELBIT SYSTEMS LTD (ESLT)
+  [  9.8] compra_grande    BAKER BROS. ADVISORS LP (Consejero de Kymera Therapeutics, Inc.) compra 7,793,433$ en Kymera Therapeutics, Inc. (KYMR)
+  [  9.0] cluster_compra   3 insiders distintos COMPRANDO en OWLS: HSIEH CHUNG HAN, WANG CHUN KAI, YU CHIH CHANG
+  [  9.0] cluster_compra   3 insiders distintos COMPRANDO en DOLE: Byrne Rory Patrick, Devine Jacinta Frances, McCann Carl Patrick
+  [  9.0] cluster_compra   3 insiders distintos COMPRANDO en CLDI: Leftwich Scott, Poma Eric E, Schoeneck James A
+  [  9.0] cluster_compra   3 insiders distintos COMPRANDO en BRNX: Brenmiller Doron, Brenmiller Nir, Zimmerman Ofir
+  [  9.0] cluster_compra   3 insiders distintos COMPRANDO en SPKLU: Jang Kurtis, Ling Antony, Rhee James
+  [  9.0] cluster_compra   3 insiders distintos COMPRANDO en KBSX: CHUANG DAVID, Chao Marie Wen-Chi, Tadla Sebastian Waldemar
+
+============================================================
+2/4  Congreso (indice oficial + PTRs)
+============================================================
+  ERROR congreso: HTTPError HTTP Error 404: Not Found
+
+============================================================
+2b/4  Cortos (posiciones bajistas) cruzados con compras
+============================================================
+  tickers con compras relevantes: 57
+  con dato de cortos: 0 de 57
+  avisos de squeeze: 0
+
+============================================================
+3/4  Portfolios por insider (18 meses de Form 4 + precios)
+============================================================
+  [57/60] GABELLI MARIO J                | 30 form | ops  52 | valor    11,691,070 | resultado       542,462 (4.9%)
+  [58/60] Faitelson Yakov                |  6 form | ops  15 | valor             0 | resultado    -8,622,441 (-14.8%)
+  [59/60] ISQ Global Fund II GP LLC      | 28 form | ops  86 | valor   134,460,697 | resultado    -3,987,473 (-0.5%)
+  [60/60] Bass David                     |  3 form | ops   4 | valor             0 | resultado       366,958 (3.2%)
+
+portfolios.json: 60 personas | con curva de evolucion: 51
+
+============================================================
+4/4  Dashboard
+============================================================
+index.html generado: 329,414 bytes
+compras: 298 | ventas: 563 | avisos: 40 | insiders: 1028 | con portfolio: 60
+clusters: 10 | contracorriente: 23 | politicos: 0 | ops congreso: 0
+
+
+Pipeline completado 2027-01-01T10:01:54
